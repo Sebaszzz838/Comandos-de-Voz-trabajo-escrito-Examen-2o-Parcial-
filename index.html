@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interfaz Inclusiva de Voz - Proyecto IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Asistente Web Accesible</h1>
+        <p id="status-text">Estado: <span id="status">Esperando...</span></p>
+        <button id="btn-start">Activar Voz</button>
+    </header>
+
+    <main id="content">
+        <section id="inicio">
+            <h2>Bienvenido</h2>
+            <p>Di <strong>"Ir a servicios"</strong> o <strong>"Ayuda"</strong> para comenzar.</p>
+        </section>
+
+        <section id="servicios" class="hidden">
+            <h2>Nuestros Servicios</h2>
+            <ul>
+                <li>Consultoría en IA</li>
+                <li>Desarrollo Accesible</li>
+                <li>Auditorías de UX</li>
+            </ul>
+        </section>
+
+        <section id="ayuda" class="hidden">
+            <h2>Panel de Ayuda</h2>
+            <p>Puedes decir comandos como: <strong>"Modo oscuro"</strong>, <strong>"Modo claro"</strong>, o <strong>"Ir a inicio"</strong>.</p>
+        </section>
+    </main>
+
+    <div id="transcript-container">
+        <p>Te escuché decir: <em id="transcript-result">...</em></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

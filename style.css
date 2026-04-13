@@ -1,0 +1,41 @@
+ :root {
+    --bg-color: #f4f4f9;
+    --text-color: #333;
+    --accent-color: #0056b3;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    padding: 2rem;
+    line-height: 1.6;
+}
+
+.dark-mode {
+    --bg-color: #1a1a1a;
+    --text-color: #f4f4f9;
+    --accent-color: #4db8ff;
+}
+
+header { border-bottom: 2px solid var(--accent-color); margin-bottom: 20px; }
+
+button {
+    padding: 10px 20px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.hidden { display: none; }
+
+#transcript-container {
+    margin-top: 30px;
+    padding: 10px;
+    background: rgba(0,0,0,0.1);
+    border-radius: 5px;
+}
